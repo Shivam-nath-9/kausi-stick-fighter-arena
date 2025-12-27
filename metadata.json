@@ -1,0 +1,5 @@
+{
+  "name": " Kausi Stick Fighter Arena",
+  "description": "A physics-based stickman fighting game featuring a 'Fair AI' system with realistic reaction times, stamina parity, and boss level progression.",
+  "requestFramePermissions": []
+}
